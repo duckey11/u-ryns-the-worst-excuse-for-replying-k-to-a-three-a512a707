@@ -1,6 +1,6 @@
 import os
 
-TEXT = "I wrote a full reply to your three paragraphs, read it back twice, realised it made me sound worse than k, so I deleted everything except the k."
+TEXT = "I wrote a full reply to your three paragraphs, read it back three times, realised it made me sound worse than k, so I deleted everything except the k."
 
 def main():
     outdir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
